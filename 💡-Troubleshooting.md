@@ -1,7 +1,8 @@
 ## 📝 Main Issues
-- Make sure you have installed **US** version. **Europe** and **Atari** game versions are unsupported. You can replace your `Taz.exe` file from any **US** version for compatibility
-- **Demo** and **Beta** versions are also unsupported
+- Make sure you have installed **US** version. **Europe** and **Atari** game versions are unsupported. You can replace your `Taz.exe` file from **US** version for compatibility
+- **Demo** and **Pre-release** versions are unsupported
 - Make sure your registry path is correct: `Settings -> Game Path`
+- Make sure you have installed [Microsoft .NET Framework 4.8](https://go.microsoft.com/fwlink/?linkid=2088631)
 
 ## 🎞 Video Issues
 - Make sure your **DirectPlay** component is enabled
@@ -25,16 +26,16 @@ The game is not designed for more than **60 FPS** refresh rate, use **FPS Cap** 
 - Buggy Gladiatoons
 - Broken chili pepper, fireflies, droplets, etc...
 
-Also you can cause some wall clipping bugs with low refresh rate: **~20 FPS**
+Also, you can cause some wall clipping bugs with low refresh rate: **~20 FPS**
 
 ## 🧪 Unstable Features
-Some trainer features unstable and can crash game in specific scenarios, use with caution:
-- Alternate Lighting
-- Glover Ball Mode
+Some trainer features are unstable and can crash game in specific scenarios, use with caution:
+- Alternate Lighting (F10)
+- Player (F12 PgUp/PgDn)
 
 ## 📎 Misc Issues
-- Game crush on debug cheats menu selection with russian language - use **mods** with fixed bugs
-- Levels loaded from debug menu crashes on scoreboard - make sure you have created user on **3rd save slot**
+- Game crush on debug cheats menu selection with Russian language - use [Russian language mod](https://gamebanana.com/mods/556918) with fixed cheat bugs
+- Game crash on level leaderboards screen - make sure you have created user on **3rd save slot**
 - Unpacking doesn't support **GameCube** (.gc) files - use **QuickBMS** with [blitz_games.bms](http://blitz_games.bms/) script
 - **dgVoodoo** watermark can be disabled with: `...\Taz Wanted\Wrappers\dgVoodoo2\dgVoodooCpl.exe`
 - You can create batch or shortcut for custom game launchers: `Taz.exe Launched`
