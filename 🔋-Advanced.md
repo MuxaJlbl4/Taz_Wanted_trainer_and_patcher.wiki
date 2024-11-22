@@ -46,7 +46,7 @@ While game is running, press **`F12` `PgUp` `PgDn`** - to change playable charac
 - 🐁 **Mouse** - `mouse.obe`
 - 🌵 **Nasty Canasta** - `nastycan.obe`
 - 🦈 **Shark** - `shark.obe`
-- 🎀 **Shedevil** - `shedevil.obe`
+- 🎀 **Shedevil** - `shedevil.obe` `shedevilbowtie.obe`
 - 😺 **Sylvester the Cat** - `sylvester.obe`
 - 😜 **Taz** - `tazdevil.obe`
 - 🥬 **Tribal Chief** - `tribalchief.obe`
