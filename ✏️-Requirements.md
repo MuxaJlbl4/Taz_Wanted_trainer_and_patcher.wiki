@@ -1,4 +1,4 @@
-## ✅ Main
+## ✅️ Main
 - **[Taz: Wanted](https://oldgamesdownload.com/file/84753-2)** - installed full **US** game version
 - **[Microsoft .NET Framework 4.8](https://go.microsoft.com/fwlink/?linkid=2088631)** - preinstalled with [Windows 10 (1903+)](https://docs.microsoft.com/en-us/dotnet/framework/migration-guide/versions-and-dependencies#net-framework-48)
 
