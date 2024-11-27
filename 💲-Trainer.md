@@ -1,6 +1,6 @@
 While game is running, use the specified keys to activate/deactivate hacks:
 
-## ☣ Cheats
+## ☣️ Cheats
 - **`F1`** **Invisibility Mode** - toggle test tube effect
 - **`F2`** **Rant Hack Mode** - toggle burp soda can effect
 - **`F3`** **Jump Hack Mode** - hold jump to move up
