@@ -1,57 +1,52 @@
-## ⭐ Buttons
-- **Patch & Play** - start game with selected patches
-- **Patch game** - apply patches without starting game
-- **Restore patches** - reset all patches
-
 ## ⚠️ General
 - **NoCD** - remove CD check during startup
 - **Skip Ads** - skip intro logos and warning banner
 - **Mods** - load custom paks from `Mods` folder
-- **4Gb Ram** - extend available memory ([source](https://ntcore.com/?page_id=371))
+- **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
 - **Cutscene Subtitles** - show subtitles for game cutscenes
 - **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console)
 - **Speedrun Mode** - lock trainer features and some patches
 - **Controls** - preset button layout for:
-	- Vanilla - default behaviour
-	- XInput - **Xbox** controllers
-	- DualSense - **DualShock**/**DualSense** controllers
+	- **Vanilla** - default behaviour
+	- **XInput** - **Xbox** controllers
+	- **DualSense** - **DualShock**/**DualSense** controllers
 - **Language** - set game language to:
-	- English - default behaviour
-	- Français - French
-	- Deutsch - German
-	- Italiano - Italian
-	- Español - Spanish
+	- **English** - default behaviour
+	- **Français** - French
+	- **Deutsch** - German
+	- **Italiano** - Italian
+	- **Español** - Spanish
 - **Scoreboard** - download level scoreboards from [speedrun.com](https://www.speedrun.com/taz_wanted) to game save file:
-	- None - default behaviour
-	- Clean - reset all scoreboards
-	- Any% - sync with [Any%](https://www.speedrun.com/ru-RU/taz_wanted?h=Any&x=02qv7jdy) category
-	- 100% - sync with [100%](https://www.speedrun.com/ru-RU/taz_wanted?h=100&x=82409md5) category
-	- Pure Any% - sync with [Pure Any%](https://www.speedrun.com/ru-RU/taz_wanted?h=pure-any&x=wk6lmxpk) category
-	- Perfect Any% - sync with [Perfect Any%](https://www.speedrun.com/ru-RU/taz_wanted?h=perfect-100&x=n2yy4p12) category
+	- **None** - default behaviour
+	- **Clean** - reset all scoreboards
+	- **Any%** - sync with [Any%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=Any&x=9d83rl2n) category
+	- **100%** - sync with [100%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=100&x=xd1v0wd8) category
+	- **Pure Any%** - sync with [Pure Any%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=pure-any&x=7kjn5jzd) category
+	- **Perfect Any%** - sync with [Perfect Any%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=perfect-100&x=xk9myogd) category
 - **Start Level** - load specific level on game startup:
-	- Main Intro - default behaviour
-	- Front End - Taz's Island
-	- Zoo-Hub - Yosemite Zoo
-	- Ice Kingdome - Ice Burg
-	- Safari - Zooney Tunes
-	- Aqua - Looney Lagoon
-	- City-Hub - Sam Francisco
-	- Dept Store - Looningdale's
-	- Museum - Samsonian Museum
-	- Construct - Bank of Samerica
-	- West-Hub - Wile E. West
-	- Ghost Town - Taz: Haunted
-	- Gold Mine - Cartoon Strip-Mine
-	- Grand Canyon - Granny Canyon
-	- Tazmania - Tazland A-maze-ment Park
-	- Random - random playable level
+	- **Main Intro** - default behaviour
+	- **Front End** - Taz's Island
+	- **Zoo-Hub** - Yosemite Zoo
+	- **Ice Kingdome** - Ice Burg
+	- **Safari** - Zooney Tunes
+	- **Aqua** - Looney Lagoon
+	- **City-Hub** - Sam Francisco
+	- **Dept Store** - Looningdale's
+	- **Museum** - Samsonian Museum
+	- **Construct** - Bank of Samerica
+	- **West-Hub** - Wile E. West
+	- **Ghost Town** - Taz: Haunted
+	- **Gold Mine** - Cartoon Strip-Mine
+	- **Grand Canyon** - Granny Canyon
+	- **Tazmania** - Tazland A-maze-ment Park
+	- **Random** - random playable level
 
 ## 📺 Graphics
 - **API** - download and replace graphic API with custom wrapper:
-	- d3d8 - default **DirectX 8.1** API
-	- d3d9 - **DirectX 9** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
-	- d3d11 - **DirectX 11** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2), unavailable with **Speedrun Mode**
-	- vulkan - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk), unavailable with **Speedrun Mode**
+	- **d3d8** - default **DirectX 8.1** API
+	- **d3d9** - **DirectX 9** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
+	- **d3d11** - **DirectX 11** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2), unavailable with **Speedrun Mode**
+	- **vulkan** - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk), unavailable with **Speedrun Mode**
 - **Res** - video resolution, prefilled with system defaults
 - **Aspect** - aspect ratio, prefilled with calculated resolution proportions, with **Speedrun Mode** can be only `4:3` or `16:9`
 - **Windowed** - set windowed mode with selected resolution and aspect ratio
@@ -63,6 +58,11 @@
 - **Point Texture Sampling** - set nearest-neighbour filtering for magnified textures
 - **Unlimited Draw Distance** - deactivate draw distance limitations
 - **Fog** - set fog density as for console versions:
-	- None - default behaviour (no fog)
-	- Normal - **Xbox** and **GameCube**
-	- Thick - **PlayStation 2**
+	- **None** - default behaviour (no fog)
+	- **Normal** - **Xbox** and **GameCube**
+	- **Thick** - **PlayStation 2**
+
+## 🚀 Buttons
+- **Patch & Play** - start game with selected patches
+- **Patch game** - apply patches without starting game
+- **Restore patches** - reset all patches
