@@ -13,7 +13,7 @@ You can select game path manually by **Browse** and **Apply** buttons; It change
 ## 🧭 Saved Taz coords
 - **x/y/z** - saved x/y/z Taz coordinates (Default = `0.0`/`0.0`/`0.0`)
 
-## ⛳ Shortcuts
+## ⛳️ Shortcuts
 - **Play** - start game (`Taz.exe Launched`)
 - **Launcher** - open native Taz: Wanted launcher (`TazLauncher.exe Forced`)
 - **Explorer** - open game folder in Windows explorer
