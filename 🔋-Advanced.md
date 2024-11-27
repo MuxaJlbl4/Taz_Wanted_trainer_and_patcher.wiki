@@ -1,9 +1,9 @@
-While game is running, press **`F12` `PgUp` `PgDn`** - to change playable character/costume:
+While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgUp` `PgDn`** - to change playable character/costume:
 
 ## ☎️ ACME Costumes
 - 😎 **Agent** - `agenthat.obe` `agentshades.obe` `agentwatch.obe`
 - 🎩 **Bandit** - `cowboybelt.obe` `cowboyhat.obe` `cowboymask.obe` `cowboymoustache.obe` `tazstubblecowboy.obe`
-- 🛠️ **Construction Worker** - `constructionbelt.obe` `constructionhat.obe`
+- 🎧 **Construction Worker** - `constructionbelt.obe` `constructionhat.obe`
 - 🔎 **Explorer** - `explorerbackpack.obe` `explorerbelt.obe` `explorerhat.obe` `explorermachete.obe` `explorermonacle.obe` `explorertaz.obe`
 - 🤠 **Indy** - `indyhat.obe` `indywhip.obe`
 - ⛏️ **Miner** - `minerbelt.obe` `minerhelmet.obe` `minerpickaxe.obe`
@@ -13,7 +13,7 @@ While game is running, press **`F12` `PgUp` `PgDn`** - to change playable charac
 - 🛹 **Skater** - `skaterbaseballcap.obe` `skaterelbowpadl.obe` `skaterelbowpadr.obe` `skaterskateboard.obe` `tazskater.obe`
 - 🏂 **Snowboarder** - `snowball.obe` `snowboard.obe` `snowboardgoggles.obe` `snowboardhat.obe` `tazsnowboarder.obe`
 - ⛑️ **Stuntman** - `crashhelmet.obe` `elbowpadl.obe` `elbowpadr.obe`
-- 🏄‍♂️ **Surfer**  - `aquashades.obe` `aquasurfboard.obe` `tazaquasurfer.obe`
+- 🏄‍ **Surfer**  - `aquashades.obe` `aquasurfboard.obe` `tazaquasurfer.obe`
 - 🧀 **SWAT** - `swatbackpack.obe` `swatcap.obe` `swatcheesegun.obe` `swatelbowpadl.obe` `swatelbowpadr.obe` `swatshades.obe` `swattaz.obe`
 - 🌴 **Tarzan** - `elephant.obe` `taztarzan.obe`
 - 🐞 **Trippy** - `taztrippy.obe` `trippyshades.obe`
