@@ -26,7 +26,7 @@
 - Try graphic wrappers or debug version of wrappers
 - Make sure **Taz.exe** process is not already launched
 
-## 🐞 Framerate Bugs
+## 🐞 Frame Rate Bugs
 The game is not designed for more than **60 FPS** refresh rate, use **Frame Limiter** or **FPS Cap** (**`F9`**) to avoid bugs:
 - Broken chili pepper
 - Buggy Gladiatoons
