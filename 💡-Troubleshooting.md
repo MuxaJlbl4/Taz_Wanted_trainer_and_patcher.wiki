@@ -37,7 +37,7 @@ Also, you can cause some wall clipping bugs with low refresh rate: **~20 FPS**
 
 ## 🧪 Unstable Features
 Some trainer features are unstable and can crash or softlock game in specific scenarios, use with caution:
-- **Alternate Lighting** with **Legacy Lighting** option enabled (**`F10`**)
+- **Alternate Lighting** with **Legacy lighting** option enabled (**`F10`**)
 - **Cooperative Mode** (**`F11`**)
 - **Player** (**`F12` `PgUp` `PgDn`**)
 
