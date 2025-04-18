@@ -5,7 +5,7 @@
 - **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
 - **Cutscene Subtitles** - show subtitles for game cutscenes
 - **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console)
-- **Speedrun Mode** - lock trainer features and some patches
+- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`)
 - **Controls** - preset button layout for:
 	- **Vanilla** - default behaviour
 	- **XInput** - **Xbox** controllers
