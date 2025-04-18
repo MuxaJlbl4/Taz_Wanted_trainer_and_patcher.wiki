@@ -1,14 +1,17 @@
 ## 🗺 Game path
-You can select game path manually by **Browse** and **Apply** buttons; It changes Windows registry value with Taz path
+You can select game path manually by **Browse** and **Apply** buttons; Replaces **Windows** registry value with **Taz: Wanted** path
 
-## 🛠 Trainer/Patcher options
+## 🛠 Trainer / Patcher options
 - **Auto save config on exit** - auto save app settings to `Patcher.xml` file on exit
 - **In-game text messages** - show/hide in-game trainer messages
+- **Legacy lighting (unstable)** - replace **Alternate Lighting** (**`F10`**) with old unsafe **Smooth Lighting** function from previous versions
 - **Screenshot sound** - play sound on screenshot take
 - **Trainer key sound** - play sound on trainer key press
-- **Camera speed:** - camera speed value for **Photo Mode** (Default = `2000.0`)
-- **Fly mode step:** - step value for fly mode movement (Default = `5000.0`)
-- **Max time scale:** - set max in-game speed (Default = `2.0`)
+- **Vertical coop split** - change split screen orientation to vertical for **Cooperative Fix**
+- **Camera speed:** - camera speed value for **Photo Mode** (Default = `2000`)
+- **Fly mode step:** - step value for fly mode movement (Default = `1000`)
+- **Max time scale:** - set max in-game speed (Default = `2`)
+- **Speedrun mode** - lock trainer features and some patches
 
 ## 🧭 Saved Taz coords
 - **x/y/z** - saved x/y/z Taz coordinates (Default = `0.0`/`0.0`/`0.0`)
@@ -42,4 +45,3 @@ You can select game path manually by **Browse** and **Apply** buttons; It change
 - **Discord** - link to [Taz: Wanted Preservation Community](https://discord.gg/m4PUvmpFWv)
 - **GitHub** - link to [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher) project
 - **Mods** -  link to [Taz: Wanted Mods](https://gamebanana.com/mods/games/21253)
-
