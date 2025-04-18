@@ -32,6 +32,6 @@ Level
     ...
 }
 ```
-3. Replace **PosX/Y/Z** with **STARTPOSITION** (or any other) values
+3. Replace **PosX/Y/Z** with corresponding **STARTPOSITION** (or any other) values
 4. Copy `\objects\motion.obe` from `vrgrandc.pc` to your unpacked `objects` folder
 5. Repack results back as `.pc` file to the `Mods` folder
