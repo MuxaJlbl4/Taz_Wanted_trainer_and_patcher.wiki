@@ -32,7 +32,7 @@ While the game is running, use the specified keys to activate/deactivate hacks:
 - **`Num +` `Num -`** **Field of View** - increase/decrease FoV angle; can be adjusted via **Patches** tab
 
 ## 🎮 Gameplay
-- **`F11`** **Cooperative Mode** - restart current level in multiplayer mode, can be used with "Vertical coop split" via **Settings** tab
+- **`F11`** **Cooperative Mode** - restart current level in multiplayer mode, can be used with "Vertical coop split" via **Settings** tab; requieres **Cooperative Fix** patch
 - **`F12`** **Player** - change playable character/costume; requieres **Advanced Cheats** patch
 	- **`Page Up` `Page Down`** - next/prev character/costume; can be adjusted via **Advanced** tab
 - **`Home`** **Indestructible Mode** - indestructible world mode
