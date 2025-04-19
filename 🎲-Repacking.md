@@ -1,4 +1,4 @@
-## 📤 Unpacking
+### 📤 Unpacking
 
 1. Press **Unpack game resources**
 2. Choose Taz **Pak** files (`.pc`, `.xpb`, `.ps2`) in the first file dialog
@@ -7,7 +7,7 @@
 
 All unpacked game files (except `*.lom`) represented in specific format, which should be converted for reading/editing. You can use: [TazWantedModdingTool](https://github.com/MilkGames/TazWantedModdingTool) for decoding
 
-## 📥 Repacking
+### 📥 Repacking
 
 1. Press **Repack game resources**
 2. Choose folder with unpacked resources in the first file dialog
