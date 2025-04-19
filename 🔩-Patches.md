@@ -49,10 +49,10 @@
 - **API** - download and replace graphic API with custom wrapper:
 	- **d3d8** - default **DirectX 8.1** API
 	- **d3d9** - **DirectX 9** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
-	- **d3d11** - **DirectX 11** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2), unavailable with **Speedrun Mode**
-	- **vulkan** - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk), unavailable with **Speedrun Mode**
+	- **d3d11** - **DirectX 11** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2), unavailable in the **Safe mode**
+	- **vulkan** - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk), unavailable in the **Safe mode**
 - **Res** - video resolution, prefilled with system defaults
-- **Aspect** - aspect ratio, prefilled with calculated resolution proportions, with **Speedrun Mode** can be only `4:3` or `16:9`
+- **Aspect** - aspect ratio, prefilled with calculated resolution proportions, in the **Safe mode** can be only `4:3` or `16:9`
 - **Windowed** - set windowed mode with selected resolution and aspect ratio
 - **Voodoo** - simplified graphics mode, incompatible with windowed mode
 - **Lighting** - enable cartoon lighting
