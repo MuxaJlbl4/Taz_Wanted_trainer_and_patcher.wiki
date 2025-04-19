@@ -2,7 +2,7 @@
 - **Patch game** - apply patches without starting game
 - **Restore patches** - reset all patches
 
-## 🚀 Startup
+### 🚀 Startup
 - **NoCD** - remove CD check during startup
 - **Skip Ads** - skip intro logos and warning banner
 - **Mods** - load custom paks from `Mods` folder
@@ -45,7 +45,7 @@
 	- **Tazmania** - Tazland A-maze-ment Park
 	- **Random** - random playable level
 
-## 📺 Graphics
+### 📺 Graphics
 - **API** - download and replace graphic API with custom wrapper:
 	- **d3d8** - default **DirectX 8.1** API
 	- **d3d9** - **DirectX 9** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
