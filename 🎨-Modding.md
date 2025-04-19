@@ -1,6 +1,6 @@
 Game mods can be found here: [https://gamebanana.com/mods/games/21253](https://gamebanana.com/mods/games/21253)
 
-## 📔 Example
+### 📔 Example
 As a mod example, you can add motion bike to the level:
 1. Unpack any `.pc` file with `.lom` file
 2. Add **motion** object to the `.lom` file:
