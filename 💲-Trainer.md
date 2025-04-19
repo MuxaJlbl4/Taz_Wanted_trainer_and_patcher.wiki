@@ -20,7 +20,7 @@ While the game is running, use the specified keys to activate/deactivate hacks:
 	- **`Num 2` `Num 8`** - move by **Z** coordinates
 	- **`Num 7` `Num 9`** - move by **Y** coordinates
 - **`Num Decimal`** **Debug Info** - show Taz angle, position and game tick rate
-- **`Print Screen`** **Take Screenshot** - save screenshot to the game folder as a **bmp** file
+- **`Print Screen`** **Take Screenshot** - save screenshot to the game folder as a **bmp** file; camera sound can be turned off via **Settings** tab
 
 ### 👀 Graphics
 - **`F6`** **Inf. Draw Distance** - toggle draw distance limitations
