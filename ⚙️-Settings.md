@@ -1,19 +1,19 @@
 ### 🗺 Game path
-You can select game path manually by **Browse** and **Apply** buttons; Replaces **Windows** registry value with **Taz: Wanted** path
+You can select game path manually by **Browse** and **Apply** buttons; replaces **Windows** registry value with **Taz: Wanted** executable path
 
 ### 🛠 Trainer / Patcher options
 - **Auto save config on exit** - auto save app settings to `Patcher.xml` file on exit
 - **Check for updates** - check new releases of **Taz Wanted Trainer & Patcher** on program start
 - **In-game text messages** - show/hide in-game trainer messages
 - **Legacy lighting (unstable)** - replace **Alternate Lighting** (**`F10`**) with old unsafe **Smooth Lighting** function from previous versions
-- **Safe mode** - lock trainer features and some patches; makes the game acceptable for speedrunning rules; this also will clean scoreboards on every game start
+- **Safe mode (for speedruns)** - lock trainer features and some patches; makes the game acceptable for speedrunning rules; this also will clean scoreboards on every game start
 - **Screenshot sound** - play sound on screenshot take
 - **Trainer key sound** - play sound on trainer key press
-- **Camera speed:** - camera speed value for **Photo Mode** (Default = `2000`)
-- **Fly mode step:** - step value for fly mode movement (Default = `1000`)
-- **Max time scale:** - set max in-game speed (Default = `2`)
-- **Score (scoreboard)** - replace scoreboard score values with **Bounty** or record **Date** (**31.12.2025** -> `$2,025,012,031`) for **Scoreboard** patch
-- **Split screen (co-op)** - change split screen orientation to **Horizontal** or **Vertical** for **Cooperative Fix** and **Cooperative Mode** (**`F11`**)
+- **Camera speed:** - camera speed value for **Photo Mode** (default = `2000`)
+- **Fly mode step:** - step value for fly mode movement (default = `1000`)
+- **Max time scale:** - set max in-game speed (default = `10.0`)
+- **Score (scoreboard)** - replace scoreboard score values with **Bounty** (default) or record **Date** (**31.12.2025** -> `$2,025,012,031`) for **Scoreboard** patch
+- **Split screen (cooperative)** - change split screen orientation to **Horizontal** or **Vertical** (default) for **Cooperative Fix** and **Cooperative Mode** (**`F11`**)
 
 ### 🧭 Saved Taz coords
 - **x/y/z** - saved x/y/z Taz coordinates (Default = `0.0`/`0.0`/`0.0`)
@@ -31,7 +31,7 @@ You can select game path manually by **Browse** and **Apply** buttons; Replaces 
 ### 📜 Config
 - **Save** - save app settings to `Patcher.xml` file
 - **Reset** - delete `Patcher.xml` file and restart app with default settings
-- **Proc. Kill** - terminate game process (hooked as **`Alt+F4`** in game)
+- **Kill Proc.** - terminate game process (hooked as **`Alt+F4`** in game)
 
 ### 💾 Savegame
 - **Clean** - delete `TazWanted.sav` file
@@ -45,5 +45,5 @@ You can select game path manually by **Browse** and **Apply** buttons; Replaces 
 
 ### 🌍 Links
 - **Discord** - link to [Taz: Wanted Preservation Community](https://discord.gg/m4PUvmpFWv)
-- **GitHub** - link to [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher) project
+- **GitHub** - link to [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher)
 - **Mods** -  link to [Taz: Wanted Mods](https://gamebanana.com/mods/games/21253)
