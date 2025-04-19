@@ -1,11 +1,15 @@
-## ⚠️ General
+- **Patch & Play** - start game with selected patches
+- **Patch game** - apply patches without starting game
+- **Restore patches** - reset all patches
+
+## 🚀 Startup
 - **NoCD** - remove CD check during startup
 - **Skip Ads** - skip intro logos and warning banner
 - **Mods** - load custom paks from `Mods` folder
 - **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
 - **Cutscene Subtitles** - show subtitles for game cutscenes
 - **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console)
-- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`)
+- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`); split screen orientation can be changed with **Vertical coop split** via **Settings** tab
 - **Controls** - preset button layout for:
 	- **Vanilla** - default behaviour
 	- **XInput** - **Xbox** controllers
@@ -61,8 +65,3 @@
 	- **None** - default behaviour (no fog)
 	- **Normal** - **Xbox** and **GameCube**
 	- **Thick** - **PlayStation 2**
-
-## 🚀 Buttons
-- **Patch & Play** - start game with selected patches
-- **Patch game** - apply patches without starting game
-- **Restore patches** - reset all patches
