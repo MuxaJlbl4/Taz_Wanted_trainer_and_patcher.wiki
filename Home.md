@@ -1,4 +1,4 @@
-Welcome to the **Taz: Wanted  Trainer & Patcher** wiki!
+Welcome to the **Taz: Wanted · Trainer & Patcher** wiki!
 
 ## ✏️ [Requirements](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements)
 
@@ -12,7 +12,7 @@ Welcome to the **Taz: Wanted  Trainer & Patcher** wiki!
 - 🎮 [Control Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-control-issues)
 - 🛍️ [Mod Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#%EF%B8%8F-mod-issues)
 - 🪛 [Specific Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-specific-issues)
-- 🐞 [FPS Bugs](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-fps-bugs)
+- 🐞 [Frame Rate Bugs](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-frame-rate-bugs)
 - 🧪 [Unstable Features](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-unstable-features)
 - 📎 [Misc Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-misc-issues)
 
@@ -24,8 +24,8 @@ Welcome to the **Taz: Wanted  Trainer & Patcher** wiki!
 
 ## 💲 [Trainer](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer)
 
-- ☣️ [Cheats](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer#%EF%B8%8F-cheats)
-- 💻 [Hacks](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer#-hacks)
+- ☣️ [Hacks](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer#%EF%B8%8F-hacks)
+- 💻 [Debug](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer#-debug)
 - 👀 [Graphics](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer#-graphics)
 - 🎮 [Gameplay](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer#-gameplay)
 
@@ -59,4 +59,3 @@ Welcome to the **Taz: Wanted  Trainer & Patcher** wiki!
 
 - 👍 [Used Projects](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%AD%90-Credits#-used-projects)
 - ❤️ [Special Thanks](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%AD%90-Credits#%EF%B8%8F-special-thanks)
-
