@@ -11,6 +11,7 @@
 - Make sure you have latest video drivers installed
 - Try windowed / fullscreen mode
 - Try another **GPU** (integrated / discrete graphics)
+- **Cooperative Fix** is not compatible with **d3d8to9**, use another **API**
 
 ### 🎮 Control Issues
 - Choose your controller via `Settings -> Controls` and choose your controller type via `Patches -> Controls`
