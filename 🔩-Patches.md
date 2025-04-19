@@ -9,7 +9,7 @@
 - **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
 - **Cutscene Subtitles** - show subtitles for game cutscenes
 - **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console)
-- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`); split screen orientation can be changed with **Vertical coop split** via **Settings** tab
+- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`); split screen orientation can be changed with **Vertical coop split** via **Settings** tab; not compatible with **d3d8to9** API
 - **Controls** - preset button layout for:
 	- **Vanilla** - default behaviour
 	- **XInput** - **Xbox** controllers
