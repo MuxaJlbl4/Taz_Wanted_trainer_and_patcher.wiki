@@ -32,9 +32,9 @@ While the game is running, use the specified keys to activate/deactivate hacks:
 - **`Num +` `Num -`** **Field of View** - increase/decrease FoV angle; can be adjusted via **Patches** tab
 
 ### 🎮 Gameplay
-- **`F11`** **Cooperative Mode** - restart current level with split screen multiplayer mode; requieres **Cooperative Fix** patch; split screen orientation can be changed with **Vertical coop split** via **Settings** tab; make sure you set up controls for **Player 2** (numpad keys are unavailable); not compatible with **d3d8to9** API
-- **`F12`** **Player** - change playable character/costume; requieres **Advanced Cheats** patch
-	- **`Page Up` `Page Down`** - next/prev character/costume; can be adjusted via **Advanced** tab
+- **`F11`** **Cooperative Mode** - restart current level with split screen multiplayer mode; requires **Cooperative Fix** patch; split screen orientation can be changed with **Vertical coop split** via **Settings** tab; make sure you set up controls for **Player 2** (numpad keys are unavailable); not compatible with **d3d8to9** API
+- **`F12`** **Player** - change playable character/costume; requires **Advanced Cheats** patch
+	- **`Page Up` `Page Down`** - next/previous character/costume; can be adjusted via **Advanced** tab
 - **`Home`** **Indestructible Mode** - indestructible world mode
 - **`End`** **Bulldozer Mode** - one touch destructions mode
 - **`Insert`** **Unsinkability** - toggle water collisions
