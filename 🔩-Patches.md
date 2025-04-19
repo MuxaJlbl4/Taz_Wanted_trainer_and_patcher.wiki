@@ -15,7 +15,7 @@
 	- **XInput** - **Xbox** controllers
 	- **DualSense** - **DualShock**/**DualSense** controllers
 - **Language** - set game language to:
-	- **English** - default behaviour
+	- **English** - English
 	- **Français** - French
 	- **Deutsch** - German
 	- **Italiano** - Italian
