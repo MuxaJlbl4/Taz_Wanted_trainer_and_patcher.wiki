@@ -1,7 +1,7 @@
 # ⚠️ Taz: Wanted · Trainer & Patcher
 Custom launcher for **Taz: Wanted** PC game with trainer features, patcher enhances and repacking ability
 
-## 🧭 Table of Content
+## ☰ Table of Contents
 
 - ✏️ **[Requirements](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements)**
 
