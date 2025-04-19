@@ -4,4 +4,4 @@
 
 ### ☑️ Optional
 - **[DirectX® End-User Runtime](https://www.microsoft.com/en-us/download/details.aspx?id=35)** - for [d3d8to9](https://github.com/crosire/d3d8to9), [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2) and [dxvk](https://github.com/doitsujin/dxvk)
-- **Internet Access** - for [custom ](https://github.com/crosire/d3d8to9)[graphic ](https://github.com/dege-diosg/dgVoodoo2)[wrappers](https://github.com/doitsujin/dxvk) and [scoreboards](https://www.speedrun.com/ru-RU/taz_wanted/levels)
+- **Internet Access** - for [custom ](https://github.com/crosire/d3d8to9)[graphic ](https://github.com/dege-diosg/dgVoodoo2)[wrappers](https://github.com/doitsujin/dxvk), update checks and [scoreboards](https://www.speedrun.com/ru-RU/taz_wanted/levels)
