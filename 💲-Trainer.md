@@ -9,13 +9,13 @@ While the game is running, use the specified keys to activate/deactivate hacks:
 - **`Backspace`** **Spin Hack Mode** - toggle spin movement acceleration hack
 
 ### 💻 Debug
-- **`F5`** **Debug Menu (Console)** - toggle developer debug menu (console)
+- **`F5`** **Debug Menu** - toggle developer debug menu (console)
 - **`Num 0`** **Photo Mode** - toggle free look camera:
 	- **`Movement`** - move camera
 	- **`Camera ←/→`** - strafe camera
 	- **`Bite`** - teleport Taz to the camera position
 - **`Num 1` `Num 3`** **Save/Load Taz Position** - store/restore current Taz position; saved position can be adjusted via **Settings** tab
-- **`Num 5`** **Fly Mode** - toggle fly mode; fly step can be adjusted via **Settings** tab:
+- **`Num 5`** **Fly Mode** - toggle fly mode; movement step can be adjusted via **Settings** tab:
 	- **`Num 4` `Num 6`** - move by **X** coordinates
 	- **`Num 2` `Num 8`** - move by **Z** coordinates
 	- **`Num 7` `Num 9`** - move by **Y** coordinates
