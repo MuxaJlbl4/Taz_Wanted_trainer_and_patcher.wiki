@@ -3,15 +3,17 @@ You can select game path manually by **Browse** and **Apply** buttons; Replaces 
 
 ### 🛠 Trainer / Patcher options
 - **Auto save config on exit** - auto save app settings to `Patcher.xml` file on exit
+- **Check for updates** - check new releases of **Taz Wanted Trainer & Patcher** on program start
 - **In-game text messages** - show/hide in-game trainer messages
 - **Legacy lighting (unstable)** - replace **Alternate Lighting** (**`F10`**) with old unsafe **Smooth Lighting** function from previous versions
+- **Safe mode** - lock trainer features and some patches; makes the game acceptable for speedrunning rules
 - **Screenshot sound** - play sound on screenshot take
 - **Trainer key sound** - play sound on trainer key press
-- **Vertical coop split** - change split screen orientation to vertical for **Cooperative Fix** and **Cooperative Mode** (**`F11`**)
 - **Camera speed:** - camera speed value for **Photo Mode** (Default = `2000`)
 - **Fly mode step:** - step value for fly mode movement (Default = `1000`)
 - **Max time scale:** - set max in-game speed (Default = `2`)
-- **Speedrun mode** - lock trainer features and some patches
+- **Score (scoreboard)** - replace scoreboard score values with **Bounty** or record **Date** for **Scoreboard** patch
+- **Split screen (co-op)** - change split screen orientation to **Horizontal** or **Vertical** for **Cooperative Fix** and **Cooperative Mode** (**`F11`**)
 
 ### 🧭 Saved Taz coords
 - **x/y/z** - saved x/y/z Taz coordinates (Default = `0.0`/`0.0`/`0.0`)
