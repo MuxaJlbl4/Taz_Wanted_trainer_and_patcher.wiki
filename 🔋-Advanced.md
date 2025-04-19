@@ -1,6 +1,6 @@
 While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgUp` `PgDn`** - to change playable character/costume:
 
-## ☎️ ACME Costumes
+### ☎️ ACME Costumes
 - 😎 **Agent** - `agenthat.obe` `agentshades.obe` `agentwatch.obe`
 - 🎩 **Bandit** - `cowboybelt.obe` `cowboyhat.obe` `cowboymask.obe` `cowboymoustache.obe` `tazstubblecowboy.obe`
 - 🎧 **Construction Worker** - `constructionbelt.obe` `constructionhat.obe`
@@ -19,7 +19,7 @@ While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgU
 - 🌼 **Trippy** - `taztrippy.obe` `trippyshades.obe`
 - 🎃 **Werewolf** - `tazwerewolf.obe`
 
-## ☢️ Characters
+### ☢️ Characters
 - 🐊 **Alligator** - `alligator.obe`
 - 🏴‍☠️ **Ape Pirate** - `pirateape.obe`
 - 🏜️ **Bandit Cowboy** - `bjshellac.obe`
