@@ -10,7 +10,7 @@ While the game is running, use the specified keys to activate/deactivate hacks:
 
 ### 💻 Debug
 - **`F5`** **Debug Menu** - toggle developer debug menu (console)
-- **`Num 0`** **Photo Mode** - toggle free look camera:
+- **`Num 0`** **Photo Mode** - toggle free look camera; velocity can be adjusted via **Settings** tab:
 	- **`Movement`** - view control
 	- **`Spin/Jump`** - move forward/backward
 	- **`Camera ←/→`** - move left/right
