@@ -1,6 +1,7 @@
 While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgUp` `PgDn`** - to change playable character/costume:
 
 ### ☎️ ACME Costumes
+
 - 😎 **Agent** - `agenthat.obe` `agentshades.obe` `agentwatch.obe`
 - 🎩 **Bandit** - `cowboybelt.obe` `cowboyhat.obe` `cowboymask.obe` `cowboymoustache.obe` `tazstubblecowboy.obe`
 - 🎧 **Construction Worker** - `constructionbelt.obe` `constructionhat.obe`
@@ -20,6 +21,7 @@ While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgU
 - 🎃 **Werewolf** - `tazwerewolf.obe`
 
 ### ☢️ Characters
+
 - 🐊 **Alligator** - `alligator.obe`
 - 🏴‍☠️ **Ape Pirate** - `pirateape.obe`
 - 🏜️ **Bandit Cowboy** - `bjshellac.obe`
@@ -56,3 +58,7 @@ While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgU
 - 🐺 **Wile E. Coyote** - `coyote.obe`
 - 🧨 **Yosemite Sam** - `yosemite.obe`
 - 👔 **Yosemite Sam Tycoon** - `tycoon.obe`
+
+### 👾 Extra Cheats
+
+**Advanced Cheats** patch also unlocks extra cheats for **Debug Menu** (**`F5`**), but most of them are not implemented in the game
