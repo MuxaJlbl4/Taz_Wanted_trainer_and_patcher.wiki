@@ -1,4 +1,4 @@
-While game is running with enabled **Advanced Cheats** patch, press **`F12` `PgUp` `PgDn`** - to change playable character/costume:
+While the game is running with enabled **Advanced Cheats** patch, press **`F12` `PgUp` `PgDn`** - to change playable character/costume; some characters can be moved only with analog controls
 
 ### ☎️ ACME Costumes
 
