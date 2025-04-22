@@ -35,6 +35,7 @@ Custom launcher for **Taz: Wanted** PC game with trainer features, patcher enhan
 
 	- ☎️ [ACME Costumes](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%94%8B-Advanced#%EF%B8%8F-acme-costumes)
 	- ☢️ [Characters](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%94%8B-Advanced#%EF%B8%8F-characters)
+	- 👾 [Extra Cheats](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%94%8B-Advanced#-extra-cheats)
 
 - ⚙️ **[Settings](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings)**
 
