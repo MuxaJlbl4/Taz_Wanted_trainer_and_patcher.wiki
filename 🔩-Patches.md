@@ -3,65 +3,90 @@
 - **Restore patches** - reset all patches
 
 ### 🚀 Startup
+
 - **NoCD** - remove CD check during startup
 - **Skip Ads** - skip intro logos and warning banner
-- **Mods** - load custom paks from `Mods` folder
+- **Mods** - load custom paks from `Mods` folder (unavailable with **Speedrun** mode)
 - **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
-- **Cutscene Subtitles** - show subtitles for game cutscenes
-- **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console)
-- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`); split screen orientation can be changed with **Vertical coop split** via **Settings** tab; not compatible with **d3d8to9** API
-- **Controls** - preset button layout for:
-	- **Vanilla** - default behaviour
-	- **XInput** - **Xbox** controllers
-	- **DualSense** - **DualShock**/**DualSense** controllers
+- **Achievements** - enable achievement tracking patches (unavailable with **Trainer** mode; no notifications with **Speedrun** mode)
+- **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console) (unavailable with **Speedrun** mode)
+- **Cutscene Subtitles** - show subtitles for game cutscenes (unavailable with **Speedrun** mode)
+- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`); split screen orientation can be changed with **Vertical split screen** via **Settings** tab (not compatible with **d3d8to9** API; unavailable with **Speedrun** mode)
 - **Language** - set game language to:
-	- **English** - English
+	- **English** - English (default)
 	- **Français** - French
 	- **Deutsch** - German
 	- **Italiano** - Italian
 	- **Español** - Spanish
-- **Scoreboard** - download level scoreboards from [speedrun.com](https://www.speedrun.com/taz_wanted) to game save file:
-	- **None** - default behaviour
-	- **Clean** - reset all scoreboards
-	- **Any%** - sync with [Any%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=Any&x=9d83rl2n) category
-	- **100%** - sync with [100%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=100&x=xd1v0wd8) category
-	- **Pure Any%** - sync with [Pure Any%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=pure-any&x=7kjn5jzd) category
-	- **Perfect Any%** - sync with [Perfect Any%](https://www.speedrun.com/ru-RU/taz_wanted/levels?h=perfect-100&x=xk9myogd) category
-- **Start Level** - load specific level on game startup:
-	- **Main Intro** - default behaviour
-	- **Front End** - Taz's Island
-	- **Zoo-Hub** - Yosemite Zoo
-	- **Ice Kingdome** - Ice Burg
-	- **Safari** - Zooney Tunes
-	- **Aqua** - Looney Lagoon
-	- **City-Hub** - Sam Francisco
-	- **Dept Store** - Looningdale's
-	- **Museum** - Samsonian Museum
-	- **Construct** - Bank of Samerica
-	- **West-Hub** - Wile E. West
-	- **Ghost Town** - Taz: Haunted
-	- **Gold Mine** - Cartoon Strip-Mine
-	- **Grand Canyon** - Granny Canyon
-	- **Tazmania** - Tazland A-maze-ment Park
-	- **Random** - random playable level
+- **Controls** - preset button layout for:
+	- **Vanilla** - default behaviour
+	- **XInput** - **Xbox** controllers
+	- **DualSense** - **DualShock**/**DualSense** controllers
+- **Level** - load specific level on the game startup (unavailable with **Speedrun** mode): 
+	- **Main Intro** - opening cutscene (default)
+	- **Front End** - Taz's Island (main menu)
+	- **Zoo Hub** - Yosemite Zoo
+	- **Zoo Icedome** - Ice Burg
+	- **Zoo Safari** - Zooney Tunes
+	- **Zoo Aqua** - Looney Lagoon
+	- **Zoo Boss** - Elephant Pong
+	- **City Hub** - Sam Francisco
+	- **City Deptstr** - Looningdale's
+	- **City Museum** - Samsonian Museum
+	- **City Construct** - Bank of Samerica
+	- **City Boss** - Gladiatoons
+	- **West Hub** - Wile E. West
+	- **West Ghost** - Taz: Haunted
+	- **West Goldmine** - Cartoon Strip-Mine
+	- **West Canyon** - Granny Canyon
+	- **West Boss** - Dodge City
+	- **Taz Hub** - Tazland A-maze-ment Park
+	- **Taz Preboss** - Disco Volcano
+	- **Taz Boss** - The Hindenbird
+	- **VR Museum** - Samsonian Museum bonus level (Vehicle Race)
+	- **VR Canyon** - Granny Canyon bonus level (Vehicle Race)
+	- **VR Deptstr** - Looningdale's bonus level (Vehicle Race)
+	- **Destr Aqua** - Looney Lagoon bonus level (Destruction)
+	- **Destr Constr** - Bank of Samerica bonus level (Destruction)
+	- **Destr Ghost** - Taz: Haunted bonus level (Destruction)
+	- **TA Icedome** - Ice Burg bonus level (Time Attack)
+	- **TA Goldmine** - Cartoon Strip-Mine bonus level (Time Attack)
+	- **TA Safari** - Zooney Tunes bonus level (Time Attack)
+	- **Random Bonus** - random bonus level
+	- **Random Boss** - random boss level
+	- **Random Level** - random generic level or hub
+- **Skill** - set default Daffy-culty (unavailable with **Speedrun** mode):
+	- **Standard** - easy skill (default)
+	- **Advanced** - medium skill
+	- **Expert** - hard skill
 
 ### 📺 Graphics
+
 - **API** - download and replace graphic API with custom wrapper:
-	- **d3d8** - default **DirectX 8.1** API
+	- **d3d8** - **DirectX 8.1** API (default)
 	- **d3d9** - **DirectX 9** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
-	- **d3d11** - **DirectX 11** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2), unavailable in the **Safe mode**
-	- **vulkan** - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk), unavailable in the **Safe mode**
+	- **d3d11** - **DirectX 11** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2) (unavailable with **Speedrun** mode)
+	- **vulkan** - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk) (unavailable with **Speedrun** mode)
 - **Res** - video resolution, prefilled with system defaults
-- **Aspect** - aspect ratio, prefilled with calculated resolution proportions, in the **Safe mode** can be only `4:3` or `16:9`
-- **Windowed** - set windowed mode with selected resolution and aspect ratio
-- **Voodoo** - simplified graphics mode, incompatible with windowed mode
+- **Aspect** - aspect ratio, prefilled with calculated resolution proportions (with **Speedrun** mode can be only `4:3` or `16:9`)
+- **Windowed** - set windowed mode with selected resolution and aspect ratio (unavailable with **Speedrun** mode)
+- **Voodoo** - simplified graphics mode (unavailable with **Windowed** mode)
 - **Lighting** - enable cartoon lighting
 - **Outlines** - enable cartoon outlines
-- **Frame Limiter** - enable **FPS** cap (`*` `/` - adjust in-game)
-- **Field of View** - override default **FoV** (`Num+` `Num-` - adjust in-game)
+- **Frame Limiter** - enable **FPS** cap (`Num *` `Num /` - adjust in-game) (unavailable with **Speedrun** mode)
+- **Field of View** - override default **FoV** (`Num -` `Num +` - adjust in-game) (unavailable with **Speedrun** mode)
 - **Point Texture Sampling** - set nearest-neighbour filtering for magnified textures
-- **Unlimited Draw Distance** - deactivate draw distance limitations
-- **Fog** - set fog density as for console versions:
+- **Unlimited Draw Distance** - deactivate draw distance limitations (unavailable with **Speedrun** mode)
+- **Fog** - set fog density as for console versions (unavailable with **Speedrun** mode):
 	- **None** - default behaviour (no fog)
 	- **Normal** - **Xbox** and **GameCube**
 	- **Thick** - **PlayStation 2**
+
+### 🎮 Game Mode
+
+- **Achievements** - makes **Achievements** patch available, but locks some trainer features, except:
+	- **Graphic Hacks** - Inf. Draw distance, Texture Filtering, Show Collisions, FPS Cap, Airbrush Shading, Field of View `F6-F10` `Num /*-+`
+	- **Take Screenshot** - `Print Screen`
+	- **Reset Current Level** - `Delete`
+- **Speedrun** - locks all trainer features and some patches, makes the game acceptable for [speedrunning rules](https://www.speedrun.com/taz_wanted?h=Any&rules=game&x=02qv7jdy)
+- **Trainer** - unlocks all trainer features and patches, except **Achievements** patch
