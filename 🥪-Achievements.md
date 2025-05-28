@@ -1,0 +1,121 @@
+Achievement tracking available with enabled **Achievements** patch in the **Achievements** game mode. **Speedrun** mode supports achievement tracking without notifications. **Trainer** mode makes achievements tracking unavailable. Achievement progression is stored in the application config file.
+
+### 👾 RetroAchievements
+
+115 achievements by [Timenoe](https://retroachievements.org/user/timenoe), ported from [RetroAchievements](https://retroachievements.org/game/19917):
+
+- 👕 **Taz, With Your Nose So Bright** - Change into a red-nosed reindeer
+- 👮 **Revenge is Sweet** - Defeat the Catcher in Yosemite Zoo
+- ⚠️ **Elephant Abolitionist** - Destroy all 7 wanted posters and complete Zooney Tunes
+- 🪙 **Hidden Treasure of Zooney Tunes** - Collect the golden Yosemite Sam statue in Zooney Tunes
+- 💥 **The Zooney Tunes Varmint** - On expert daffy-culty, earn the destruction bonus in Zooney Tunes
+- 💲 **Zooney Tunes' Most Wanted** - On expert daffy-culty, reach the maximum bounty of $10,000 in Zooney Tunes
+- 🥪 **Fine Cuisine of Zooney Tunes** - On expert daffy-culty, eat all 100 sandwiches in Zooney Tunes
+- 👕 **Taz Rad Devil** - Change into a skater
+- 👮 **Cage-Free Zooney Tunes** - Defeat all 6 Catchers in Zooney Tunes
+- 🥷 **The Zooney Tunes Assassin** - Defeat all 6 Catchers in Zooney Tunes on Expert Daffy-culty without being caught
+- 🚙 **No Monkeying Around** - Destroy the wanted poster on the cliff van in Zooney Tunes without swinging from monkeys or bouncing on tires
+- 🎮 **Safari Speedster** - Complete the Zooney Tunes bonus game
+- 🏅 **Zoolander** - Complete the Zooney Tunes bonus game with at least 0:12:0 left on the clock
+- ⚠️ **Prepare for Takeoff** - Destroy all 7 wanted posters and complete Ice Burg
+- 🪙 **Hidden Treasure of Ice Burg** - Collect the golden Yosemite Sam statue in Ice Burg
+- 💥 **The Ice Burg Varmint** - On expert daffy-culty, earn the destruction bonus in Ice Burg
+- 💲 **Ice Burg's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $20,000 in Ice Burg
+- 🥪 **Fine Cuisine of Ice Burg** - On expert daffy-culty, eat all 100 sandwiches in Ice Burg
+- 👕 **Taz Cool as Ice, Baby** - Change into a snowboarder
+- 👮 **Cage-Free Ice Burg** - Defeat all 6 Catchers in Ice Burg
+- 🥷 **The Ice Burg Assassin** - Defeat all 6 Catchers in Ice Burg on Expert Daffy-culty without being caught
+- 🎮 **Blistering Blitzer** - Complete the Ice Burg bonus game
+- 🏅 **Taz Only Involved in Quality Work** - Complete the Ice Burg bonus game with at least 0:20:0 left on the clock
+- ⚠️ **Radical Raft** - Destroy all 7 wanted posters and complete Looney Lagoon
+- 🪙 **Hidden Treasure of Looney Lagoon** - Collect the golden Yosemite Sam statue in Looney Lagoon
+- 💥 **The Looney Lagoon Varmint** - On expert daffy-culty, earn the destruction bonus in Looney Lagoon
+- 💲 **Looney Lagoon's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $30,000 in Looney Lagoon
+- 🥪 **Fine Cuisine of Looney Lagoon** - On expert daffy-culty, eat all 100 sandwiches in Looney Lagoon
+- 👕 **Hang Ten, Duuude** - Change into a surfer
+- 👮 **Cage-Free Looney Lagoon** - Defeat all 4 Catchers in Looney Lagoon
+- 🥷 **The Looney Lagoon Assassin** - Defeat all 4 Catchers in Looney Lagoon on Expert Daffy-culty without being caught
+- 🎮 **Wavy Walloper** - Complete the Looney Lagoon bonus game
+- 🏅 **Radical Crate Ravager** - Complete the Looney Lagoon bonus game while destroying at least 100 crates
+- ⚔️ **Gossamer Gobbler** - Defeat Gossamer in Elephant Pong
+- 🏆 **Pong Professional** - On expert daffy-culty, defeat Gossamer in Elephant Pong without letting him score
+- ⚠️ **Glizzy Gladiator** - Destroy all 7 wanted posters and complete Samsonian Museum
+- 🪙 **Hidden Treasure of Samsonian Museum** - Collect the golden Yosemite Sam statue in Samsonian Museum
+- 💥 **The Samsonian Museum Varmint** - On expert daffy-culty, earn the destruction bonus in Samsonian Museum
+- 💲 **Samsonian Museum's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $75,000 in Samsonian Museum
+- 🥪 **Fine Cuisine of Samsonian Museum** - On expert daffy-culty, eat all 100 sandwiches in Samsonian Museum
+- 👕 **Fujibayashi Naga-Taz** - Change into a ninja
+- 👮 **Cage-Free Samsonian Museum** - Defeat the Catcher in Samsonian Museum
+- 🥷 **The Samsonian Museum Assassin** - Defeat the Catcher in Samsonian Museum on Expert Daffy-culty without being caught
+- 🎮 **Productive Polisher** - Complete the Samsonian Museum bonus game
+- 🏅 **Janitor of the Year** - Complete the Samsonian Museum bonus game in 35s or less
+- ⚠️ **Department Store Delivery** - Destroy all 7 wanted posters and complete Looningdale's
+- 🪙 **Hidden Treasure of Looningdale's** - Collect the golden Yosemite Sam statue in Looningdale's
+- 💥 **The Looningdale's Varmint** - On expert daffy-culty, earn the destruction bonus in Looningdale's
+- 💲 **Looningdale's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $50,000 in Looningdale's
+- 🥪 **Fine Cuisine of Looningdale's** - On expert daffy-culty, eat all 100 sandwiches in Looningdale's
+- 👕 **Yo, Yo, Yo** - Change into a DJ
+- 👮 **Cage-Free Looningdale's** - Defeat all 4 Catchers in Looningdale's
+- 🥷 **The Looningdale's Assassin** - Defeat all 4 Catchers in Looningdale's on Expert Daffy-culty without being caught
+- 🎮 **Retail Racer** - Complete the Looningdale's bonus game
+- 🏅 **Shopping Cart Hero** - Complete the Looningdale's bonus game in 45.0s or less
+- ⚠️ **Demolition Detour** - Destroy all 7 wanted posters and complete Bank of Samerica
+- 🪙 **Hidden Treasure of Bank of Samerica** - Collect the golden Yosemite Sam statue in Bank of Samerica
+- 💥 **The Bank of Samerica Varmint** - On expert daffy-culty, earn the destruction bonus in Bank of Samerica
+- 💲 **Bank of Samerica's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $100,000 in Bank of Samerica
+- 🥪 **Fine Cuisine of Bank of Samerica** - On expert daffy-culty, eat all 100 sandwiches in Bank of Samerica
+- 👕 **Freeze! This Is a Raid** - Change into a SWAT officer
+- 👮 **Cage-Free Bank of Samerica** - Defeat all 6 Catchers in Bank of Samerica
+- 🥷 **The Bank of Samerica Assassin** - Defeat all 6 Catchers in Bank of Samerica on Expert Daffy-culty without being caught
+- 🎮 **Skyscraper Scavenger** - Complete the Bank of Samerica bonus game
+- 🏅 **Ferocious Taz in the Clouds** - Complete the Bank of Samerica bonus game while destroying at least 75 crates
+- ⚔️ **Daffy Dominator** - Defeat Daffy in Gladiatoons
+- 🏆 **High Roller** - On expert daffy-culty, defeat Daffy in Gladiatoons without losing the lead after 1:30:0
+- ⚠️ **High Noon Shooter** - Destroy all 7 wanted posters and complete Granny Canyon
+- 🪙 **Hidden Treasure of Granny Canyon** - Collect the golden Yosemite Sam statue in Granny Canyon
+- 💥 **The Granny Canyon Varmint** - On expert daffy-culty, earn the destruction bonus in Granny Canyon
+- 💲 **Granny Canyon's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $250,000 in Granny Canyon
+- 🥪 **Fine Cuisine of Granny Canyon** - On expert daffy-culty, eat all 100 sandwiches in Granny Canyon
+- 👕 **Go Ahead, Make Taz Day** - Change into a cowboy
+- 👮 **Cage-Free Granny Canyon** - Defeat all 4 Catchers in Granny Canyon
+- 🥷 **The Granny Canyon Assassin** - Defeat all 4 Catchers in Granny Canyon on Expert Daffy-culty without being caught
+- 🎮 **Desert Dasher** - Complete the Granny Canyon bonus game
+- 🏅 **I'm a Rocket Taz** - Complete the Granny Canyon bonus game in 50s or less
+- ⚠️ **Digging for Gold** - Destroy all 7 wanted posters and complete Cartoon Strip-Mine
+- 🪙 **Hidden Treasure of Cartoon Strip-Mine** - Collect the golden Yosemite Sam statue in Cartoon Strip-Mine
+- 💥 **The Cartoon Strip-Mine Varmint** - On expert daffy-culty, earn the destruction bonus in Cartoon Strip-Mine
+- 💲 **Cartoon Strip-Mine's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $500,000 in Cartoon Strip-Mine
+- 🥪 **Fine Cuisine of Cartoon Strip-Mine** - On expert daffy-culty, eat all 100 sandwiches in Cartoon Strip-Mine
+- 👕 **Snakes…Why’d It Have to Be Snakes?** - Change into an adventurer
+- 👮 **Cage-Free Cartoon Strip-Mine** - Defeat all 4 Catchers in Cartoon Strip-Mine
+- 🥷 **The Cartoon Strip-Mine Assassin** - Defeat all 4 Catchers in Cartoon Strip-Mine on Expert Daffy-culty without being caught
+- 🎮 **Swift Spelunker** - Complete the Cartoon Strip-Mine bonus game
+- 🏅 **Bad(t)azz** - Complete the Cartoon Strip-Mine bonus game with at least 0:25:0 left on the clock
+- ⚠️ **Big Bad Taz** - Destroy all 7 wanted posters and complete Taz: Haunted
+- 🪙 **Hidden Treasure of Taz: Haunted** - Collect the golden Yosemite Sam statue in Taz: Haunted
+- 💥 **The Taz: Haunted Varmint** - On expert daffy-culty, earn the destruction bonus in Taz: Haunted
+- 💲 **Taz: Haunted's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $750,000 in Taz: Haunted
+- 🥪 **Fine Cuisine of Taz: Haunted** - On expert daffy-culty, eat all 100 sandwiches in Taz: Haunted
+- 👕 **Taz: Unleased** - Change into a werewolf
+- 👮 **Cage-Free Taz: Haunted** - Defeat all 4 Catchers in Taz: Haunted
+- 🥷 **The Taz: Haunted Assassin** - Defeat all 4 Catchers in Taz: Haunted on Expert Daffy-culty without being caught
+- 🏀 **Glove to See It** - Transform into the iconic ball from Glover
+- 🎮 **Hopping Hound** - Complete the Taz: Haunted bonus game
+- 🏅 **Taz Need to Lay off the Booze** - Complete the Taz: Haunted bonus game while destroying at least 100 crates
+- ⚔️ **Sam Suppressor** - Defeat Yosemite Sam in Dodge City
+- 🏆 **Pesky Critter** - On expert daffy-culty, defeat Yosemite Sam in Dodge City without getting hit by an explosion
+- ⚠️ **Taz's Dominion** - Destroy all 7 wanted posters and complete Tazland A-maze-ment Park
+- 🪙 **Hidden Treasure of Tazland A-maze-ment Park** - Collect the golden Yosemite Sam statue in Tazland A-maze-ment Park
+- 💥 **The Tazland A-maze-ment Park Varmint** - On expert daffy-culty, earn the destruction bonus in Tazland A-maze-ment Park
+- 💲 **Tazland A-maze-ment Park's Most Wanted** - On expert daffy-culty, reach the maximum bounty of $1,000,000 in Tazland A-maze-ment Park
+- 🥪 **Fine Cuisine of Tazland A-maze-ment Park** - On expert daffy-culty, eat all 100 sandwiches in Tazland A-maze-ment Park
+- 👕 **Ta(r)zan** - Change into a caveman
+- 👮 **Cage-Free Tazland A-maze-ment Park** - Defeat all 5 Catchers in Tazland A-maze-ment Park
+- 🥷 **The Tazland A-maze-ment Park Assassin** - Defeat all 5 Catchers in Tazland A-maze-ment Park on Expert Daffy-culty without being caught
+- ⚔️ **Sam Samba** - Defeat Yosemite Sam in Disco Volcano
+- 🏆 **Groovy Varmint** - On expert daffy-culty, defeat Yosemite Sam in Disco Volcano without touching lava or letting him score
+- ⚔️ **Tweety Tranquilizer** - Defeat Tweety in The Hindenbird and reunite Taz with his wife!
+- 🏆 **Hydrogen Leak** - On expert daffy-culty, defeat Tweety in The Hindenbird without getting hit
+- 🎯 **Tazmanian Sniper** - Defeat a zoo keeper with a ranged costume attack from a great distance
+- 📖 **Gallery Gazer** - Collect all 10 gallery pages
+- 💰 **#1 Most Wanted** - Complete the game on Expert Daffy-culty with the highest possible bounty of $3,142,000
