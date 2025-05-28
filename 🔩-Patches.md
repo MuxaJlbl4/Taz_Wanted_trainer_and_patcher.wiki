@@ -64,7 +64,7 @@
 
 - **API** - download and replace graphic API with custom wrapper:
 	- **d3d8** - **DirectX 8.1** API (default)
-	- **d3d9** - **DirectX 9** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
+	- **d3d9** - **DirectX 9.0c** wrapper [d3d8to9](https://github.com/crosire/d3d8to9)
 	- **d3d12** - **DirectX 11/12** wrapper [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2) (unavailable with **Speedrun** mode)
 	- **vulkan** - **Vulkan** wrapper [dxvk](https://github.com/doitsujin/dxvk) (unavailable with **Speedrun** mode)
 - **Res** - video resolution, prefilled with system defaults
