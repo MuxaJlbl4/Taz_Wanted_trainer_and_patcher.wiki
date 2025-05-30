@@ -23,9 +23,9 @@
 
 ### 🎮 Control Issues
 
-- Choose your controller via `Settings -> Controls` and choose your controller type via `Patches -> Controls`
+- Choose your controller via `Settings -> Controls` and choose your controller type via `Patches -> Layout`
 - Trainer keys (numpad, function keys, etc.) are not available in the game, make sure **Player 2** controls are not default
-- Set **Vanilla** option for **Controls** settings and configure layout manually via `Settings -> Controls`
+- Set **Vanilla** option for **Layout** settings and configure layout manually via `Settings -> Controls`
 
 ### 🪛 Compatibility Issues
 
@@ -35,7 +35,7 @@
 ### 🛍️ Mod Issues
 
 - Some mods can be incompatible with each other and may cause game crush in the specific scenarios
-- Some "heavy" mods can require **4Gb Ram** patch
+- Some "heavy" mods may require **4Gb Ram** patch
 
 ### 🗺️ Walkthrough Issues
 
