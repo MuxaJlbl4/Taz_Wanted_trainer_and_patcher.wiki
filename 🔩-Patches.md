@@ -4,7 +4,7 @@
 
 ### 🚀 Startup
 
-- **NoCD** - remove CD check during startup
+- **NoCD** - bypass CD check during startup
 - **Skip Ads** - skip intro logos and warning banner
 - **Mods** - load custom paks from `Mods` folder (unavailable with **Speedrun** mode)
 - **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
