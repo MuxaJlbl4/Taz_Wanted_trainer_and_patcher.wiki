@@ -1,15 +1,19 @@
+# ⚠️ [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki#%EF%B8%8F-taz-wanted--trainer--patcher)
+
 - ✏️ **[Requirements](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements)**
 
 	- ✅️ [Main](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements#%EF%B8%8F-main)
-	- ☑️ [Optional](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements#%EF%B8%8F-optional)
+	- ☑️ [System](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements#%EF%B8%8F-system)
 
 - 💡 **[Troubleshooting](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting)**
 
 	- 📝 [Main Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-main-issues)
 	- 🎞 [Video Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-video-issues)
+	- 🍫 [dgVoodoo2 Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-dgvoodoo2-issues)
 	- 🎮 [Control Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-control-issues)
+	- 🪛 [Compatibility Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-compatibility-issues)
 	- 🛍️ [Mod Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#%EF%B8%8F-mod-issues)
-	- 🪛 [Specific Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-specific-issues)
+	- 🗺️ [Walkthrough Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#%EF%B8%8F-walkthrough-issues)
 	- 🐞 [Frame Rate Bugs](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-frame-rate-bugs)
 	- 🧪 [Unstable Features](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-unstable-features)
 	- 📎 [Misc Issues](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%A1-Troubleshooting#-misc-issues)
@@ -18,6 +22,11 @@
 
 	- 🚀 [Startup](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%94%A9-Patches#-startup)
 	- 📺 [Graphics](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%94%A9-Patches#-graphics)
+	- 🎮 [Game Mode](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%94%A9-Patches#-game-mode)
+
+- 🥪 **[Achievements](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%A5%AA-Achievements)**
+
+	- 👾 [RetroAchievements](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%A5%AA-Achievements#-retroachievements)
 
 - 💲 **[Trainer](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%92%B2-Trainer)**
 
@@ -40,9 +49,9 @@
 	- ⛳️ [Shortcuts](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#%EF%B8%8F-shortcuts)
 	- 🔨 [Settings](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-settings)
 	- 📜 [Config](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-config)
-	- 💾 [Savegame](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-savegame)
 	- 📎 [Misc](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-misc)
 	- 🌍 [Links](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-links)
+	- 🌍 [Hubs](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-hubs)
 
 - 🎲 **[Repacking](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%8E%B2-Repacking)**
 
