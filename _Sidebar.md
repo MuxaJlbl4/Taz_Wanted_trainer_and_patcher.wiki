@@ -1,4 +1,4 @@
-# ⚠️ [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki#%EF%B8%8F-taz-wanted--trainer--patcher)
+### ⚠️ [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki#%EF%B8%8F-taz-wanted--trainer--patcher)
 
 - ✏️ **[Requirements](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9C%8F%EF%B8%8F-Requirements)**
 
