@@ -50,7 +50,7 @@ While the game is running with enabled **Advanced Cheats** patch, press **`F12` 
 - 🦈 **Shark** - `shark.obe`
 - 🎀 **Shedevil** - `shedevil.obe` `shedevilbowtie.obe`
 - 😺 **Sylvester the Cat** - `sylvester.obe`
-- 🌀 **Taz** - `tazdevil.obe`
+- 🌪 **Taz** - `tazdevil.obe`
 - 🥬 **Tribal Chief** - `tribalchief.obe`
 - 🐤 **Tweety** - `tweety.obe`
 - 🐥 **Tweety Mecha** - `mechatweety.obe`
