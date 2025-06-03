@@ -53,8 +53,8 @@ Custom launcher for **Taz: Wanted** PC game with trainer features, patcher enhan
 	- 🔨 [Settings](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-settings)
 	- 📜 [Config](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-config)
 	- 📎 [Misc](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-misc)
+	- 🌎 [Hubs](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-hubs)
 	- 🌍 [Links](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-links)
-	- 🌍 [Hubs](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%E2%9A%99%EF%B8%8F-Settings#-hubs)
 
 - 🎲 **[Repacking](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher/wiki/%F0%9F%8E%B2-Repacking)**
 
