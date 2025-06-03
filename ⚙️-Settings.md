@@ -45,14 +45,16 @@ You can select game path manually by **Browse** and **Apply** buttons. This will
 - **Delete game save** - delete `TazWanted.sav` file
 - **Update API's** - download latest graphics API wrappers to the game folder ([D3D9](https://github.com/crosire/d3d8to9), [D3D11/12](https://github.com/dege-diosg/dgVoodoo2) and [Vulkan](https://github.com/doitsujin/dxvk))
 
-### 🌎 Links
+### 🌎 Hubs
 
 - **hiddenpalace.org** - Taz: Wanted page on [hiddenpalace.org](https://hiddenpalace.org/Category:Taz:_Wanted_prototypes)
 - **retroachievements.org** - Taz: Wanted page on [retroachievements.org](https://retroachievements.org/game/19917)
 - **speedrun.com** - Taz: Wanted page on [speedrun.com](https://www.speedrun.com/taz_wanted)
+- **tcrf.net** - Taz: Wanted page on [tcrf.net](https://tcrf.net/Taz:_Wanted)
 
-### 🌍 Hubs
+### 🌍 Links
 
 - **Discord** - link to [Taz: Wanted Preservation Community](https://discord.gg/m4PUvmpFWv)
 - **GitHub** - link to [Taz: Wanted · Trainer & Patcher](https://github.com/MuxaJlbl4/Taz_Wanted_trainer_and_patcher)
+- **In-game cheats** -  link to [Taz: Wanted in-game cheats](https://github.com/MuxaJlbl4/Game-Data-Mining/blob/main/Taz%20Wanted/Cheat%20Codes.md)
 - **Mods** -  link to [Taz: Wanted Mods](https://gamebanana.com/mods/games/21253)
