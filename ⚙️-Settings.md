@@ -4,7 +4,7 @@ You can select game path manually by **Browse** and **Apply** buttons. This will
 
 ### 🛠 Trainer / Patcher options
 
-- **Auto save config on exit** - auto save app settings to `Patcher.xml` file on exit
+- **Auto save config on exit** - auto save app settings to `xml` file on exit to the game folder, should be turned on for achievement progress storage
 - **Check for updates** - check new releases of **Taz Wanted Trainer & Patcher** on program start
 - **In-game text messages** - show/hide in-game trainer messages
 - **Legacy lighting (unstable)** - replace **Alternate Lighting** (**`F10`**) with old unsafe **Smooth Lighting** function from previous versions
