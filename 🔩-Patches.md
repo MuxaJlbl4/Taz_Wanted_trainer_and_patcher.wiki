@@ -9,9 +9,9 @@
 - **Mods** - load custom paks from `Mods` folder (unavailable with **Speedrun** mode)
 - **4Gb Ram** - extend available memory ([ntcore.com](https://ntcore.com/?page_id=371))
 - **Achievements** - enable achievement tracking patches (unavailable with **Trainer** mode; no notifications with **Speedrun** mode)
-- **Advanced Cheats** - enable specific patches for **Player** trainer cheat (`F12` `PgUp` `PgDn`) and unlocks all cheats in debug menu (console) (unavailable with **Speedrun** mode)
+- **Advanced Cheats** - enable specific patches for **Player** trainer cheat (**`F12` `PgUp` `PgDn`**), **Airbrush Shading** (**`F10`**) and unlocks all cheats for debug menu (console) (unavailable with **Speedrun** mode)
 - **Cutscene Subtitles** - show subtitles for game cutscenes (unavailable with **Speedrun** mode)
-- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (`F11`); split screen orientation can be changed with **Vertical split screen** via **Settings** tab (not compatible with **d3d8to9** API; unavailable with **Speedrun** mode)
+- **Cooperative Fix** - enable specific patches for **Cooperative Mode** trainer cheat (**`F11`**); split screen orientation can be changed with **Vertical split screen** via **Settings** tab (not compatible with **d3d8to9** API; unavailable with **Speedrun** mode)
 - **Language** - set game language to:
 	- **English** - English (default)
 	- **Français** - French
@@ -73,8 +73,8 @@
 - **Voodoo** - simplified graphics mode (unavailable with **Windowed** mode)
 - **Lighting** - enable cartoon lighting
 - **Outlines** - enable cartoon outlines
-- **Frame Limiter** - enable **FPS** cap (`Num *` `Num /` - adjust in-game) (unavailable with **Speedrun** mode)
-- **Field of View** - override default **FoV** (`Num -` `Num +` - adjust in-game) (unavailable with **Speedrun** mode)
+- **Frame Limiter** - enable **FPS** cap (**`Num *` `Num /`** - adjust in-game) (unavailable with **Speedrun** mode)
+- **Field of View** - override default **FoV** (**`Num -` `Num +`** - adjust in-game) (unavailable with **Speedrun** mode)
 - **Point Texture Sampling** - set nearest-neighbour filtering for magnified textures
 - **Unlimited Draw Distance** - deactivate draw distance limitations (unavailable with **Speedrun** mode)
 - **Fog** - set fog density as for console versions (unavailable with **Speedrun** mode):
@@ -85,8 +85,8 @@
 ### 🎮 Game Mode
 
 - **Achievements** - makes **Achievements** patch available, but locks some trainer features, except:
-	- **Graphic Hacks** - Inf. Draw distance, Texture Filtering, Show Collisions, FPS Cap, Airbrush Shading, Field of View `F6-F10` `Num /*-+`
-	- **Take Screenshot** - `Print Screen`
-	- **Reset Current Level** - `Delete`
+	- **Graphic Hacks** - Inf. Draw distance, Texture Filtering, Show Collisions, FPS Cap, Airbrush Shading, Field of View **`F6-F10` `Num /*-+`**
+	- **Take Screenshot** - **`Print Screen`**
+	- **Reset Current Level** - **`Delete`**
 - **Speedrun** - locks all trainer features and some patches, makes the game acceptable for [speedrunning rules](https://www.speedrun.com/taz_wanted?h=Any&rules=game&x=02qv7jdy)
 - **Trainer** - unlocks all trainer features and patches, except **Achievements** patch
